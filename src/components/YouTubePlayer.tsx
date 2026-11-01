@@ -42,7 +42,8 @@ export function YouTubePlayer({ videoId, title, thumbnailUrl, playLabel }: YouTu
         loading="lazy"
         className="size-full object-cover opacity-90 transition-opacity group-hover:opacity-100"
       />
-      <span className="absolute inset-0 m-auto flex size-16 items-center justify-center rounded-full bg-cream/90 text-accent shadow-lg transition-transform group-hover:scale-105">
+      {/* With a mouse the play button shows on hover only; touch screens have no hover, so it stays there. */}
+      <span className="absolute inset-0 m-auto flex size-16 items-center justify-center rounded-full bg-cream/90 text-accent shadow-lg transition group-hover:scale-105 group-hover:opacity-100 group-focus-visible:opacity-100 [@media(hover:hover)]:opacity-0">
         <svg viewBox="0 0 24 24" className="ml-1 size-6" aria-hidden="true">
           <path d="M8 5v14l11-7z" fill="currentColor" />
         </svg>
