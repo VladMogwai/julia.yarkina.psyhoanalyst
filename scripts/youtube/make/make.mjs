@@ -1,4 +1,4 @@
-// Makes a cover (1280x720 JPEG) and a 5-second intro (1920x1080 MP4 with piano) for a new video.
+// Makes a cover (1280x720 JPEG) and a 7-second intro (1920x1080 MP4 with piano) for a new video.
 // Usage and options: scripts/youtube/README.md.
 import { parseArgs } from "node:util";
 import { mkdirSync } from "node:fs";

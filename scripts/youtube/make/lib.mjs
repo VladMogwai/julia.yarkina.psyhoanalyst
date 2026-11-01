@@ -121,7 +121,7 @@ export async function renderMusic(music, out) {
 
 /**
  * The intro track for a kind of video (intro-music.json) as ffmpeg input arguments and filter, or null when its file is
- * not on this computer. For the usual 5 seconds the filter is the one chosen by ear; for a ready-made intro of another
+ * not on this computer. For the usual length the filter is the one chosen by ear; for a ready-made intro of another
  * length the piece runs that long and fades out smoothly over its last 1.6 seconds.
  */
 export function introTrack(kind, seconds = SECONDS) {
@@ -135,7 +135,7 @@ export function introTrack(kind, seconds = SECONDS) {
 }
 
 /**
- * The 5-second intro as MP4 with music: the track chosen for this kind of video, else the notes of music/intro.json.
+ * The 7-second intro as MP4 with music: the track chosen for this kind of video, else the notes of music/intro.json.
  * width/fps follow the video it goes in front of (16:9 is assumed for the picture; the studio pads other shapes).
  * Audio is 48 kHz stereo AAC, silent if neither the track nor the soundfont is there.
  */
