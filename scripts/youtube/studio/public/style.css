@@ -77,6 +77,7 @@ kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4p
 button:not(.ghost) kbd { background: transparent; color: inherit; border-color: rgba(255, 255, 255, .4); }
 
 @media (max-width: 640px) {
-  header { padding: 12px 16px; }
+  header { padding: 12px 16px; flex-wrap: wrap; position: static; } /* not sticky: on a phone it would take a fifth of the screen */
+  header > div { flex-wrap: wrap; } /* the buttons go onto more lines instead of widening the page */
   h1 { font-size: 22px; }
 }
