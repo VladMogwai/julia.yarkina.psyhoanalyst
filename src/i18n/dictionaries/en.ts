@@ -152,6 +152,8 @@ export const en: Dictionary = {
     sendCode: "Get a code",
     codeSent:
       "A letter has been sent to {email}. Follow the link in it or enter the code if it has one.",
+    codeRecent:
+      "A code was just sent to {email}. Find the latest letter (check Spam too) and enter the code from it. A new code can be requested in a minute.",
     codeLabel: "Code from the letter",
     verify: "Sign in",
     wrongCode: "The code did not work or has expired. Please try again.",

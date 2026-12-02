@@ -13,6 +13,8 @@ export function SignInForm({ texts }: { texts: Texts }) {
   const [step, setStep] = useState<"email" | "code">("email");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  // A code was asked for again too soon: the earlier letter still holds a valid one.
+  const [recent, setRecent] = useState(false);
 
   async function submitEmail(event: React.FormEvent) {
     event.preventDefault();
@@ -20,9 +22,15 @@ export function SignInForm({ texts }: { texts: Texts }) {
     setError("");
     try {
       await sendCode(email.trim());
+      setRecent(false);
       setStep("code");
-    } catch {
-      setError(texts.sendError);
+    } catch (caught) {
+      if ((caught as { code?: string }).code === "over_email_send_rate_limit") {
+        setRecent(true);
+        setStep("code");
+      } else {
+        setError(texts.sendError);
+      }
     } finally {
       setBusy(false);
     }
@@ -67,7 +75,7 @@ export function SignInForm({ texts }: { texts: Texts }) {
         </form>
       ) : (
         <form onSubmit={submitCode} className="mt-4">
-          <p className="text-muted">{texts.codeSent.replace("{email}", email)}</p>
+          <p className="text-muted">{(recent ? texts.codeRecent : texts.codeSent).replace("{email}", email)}</p>
           <label className="mt-5 block text-sm font-semibold" htmlFor="sign-in-code">
             {texts.codeLabel}
           </label>

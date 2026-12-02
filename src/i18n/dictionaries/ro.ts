@@ -152,6 +152,8 @@ export const ro: Dictionary = {
     sendCode: "Primește codul",
     codeSent:
       "Am trimis un e-mail la {email}. Urmează linkul din el sau introdu codul, dacă îl conține.",
+    codeRecent:
+      "Un cod tocmai a fost trimis la {email}. Caută ultimul e-mail (verifică și dosarul Spam) și introdu codul din el. Poți cere un cod nou peste un minut.",
     codeLabel: "Codul din e-mail",
     verify: "Autentifică-te",
     wrongCode: "Codul nu este corect sau a expirat. Încearcă din nou.",

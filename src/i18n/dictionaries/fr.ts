@@ -153,6 +153,8 @@ export const fr: Dictionary = {
     sendCode: "Recevoir le code",
     codeSent:
       "Un e-mail a été envoyé à {email}. Cliquez sur le lien qu’il contient ou saisissez le code s’il y figure.",
+    codeRecent:
+      "Un code vient d’être envoyé à {email}. Retrouvez le dernier e-mail (vérifiez aussi les spams) et saisissez le code qu’il contient. Un nouveau code peut être demandé dans une minute.",
     codeLabel: "Code reçu",
     verify: "Se connecter",
     wrongCode: "Code incorrect ou expiré. Réessayez.",
