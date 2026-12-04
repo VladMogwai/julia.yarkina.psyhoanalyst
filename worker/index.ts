@@ -6,6 +6,8 @@
  *                                 is connected, the thanks page saying payment opens soon)
  *   POST /api/wayforpay/callback  WayForPay → marks the order and grants (or revokes) access
  *   *    /api/wayforpay/return    WayForPay sends the buyer back → redirect to the thank-you page
+ *   cron (daily)                  one small database query, so the free Supabase project is never paused
+ *                                 for inactivity
  *
  * Secrets (Cloudflare dashboard → Worker → Settings → Variables and secrets):
  *   SUPABASE_SECRET_KEY, WAYFORPAY_MERCHANT_ACCOUNT, WAYFORPAY_SECRET_KEY
@@ -61,6 +63,14 @@ const worker = {
       return json({ error: "server_error" }, 500);
     }
     return env.ASSETS.fetch(request);
+  },
+
+  async scheduled(_controller: unknown, env: Env): Promise<void> {
+    const response = await fetch(`${env.SUPABASE_URL}/rest/v1/products?select=slug&limit=1`, {
+      headers: { apikey: env.SUPABASE_PUBLISHABLE_KEY },
+    });
+    if (!response.ok) throw new Error(`Supabase keep-alive: ${response.status} ${await response.text()}`);
+    console.log("Supabase keep-alive: ok");
   },
 };
 
