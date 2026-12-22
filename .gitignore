@@ -58,3 +58,6 @@ supabase/seed/
 /scripts/youtube/studio-data/
 /scripts/youtube/studio/app/vendor/
 /scripts/youtube/studio/app/dist/
+
+# large source media, not deployed
+/media/

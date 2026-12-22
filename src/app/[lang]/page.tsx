@@ -93,14 +93,17 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
           <source src={heroVideo.webm} type="video/webm" />
           <source src={heroVideo.mp4} type="video/mp4" />
         </video>
-        <div className="absolute inset-0 -z-10 bg-ink/55" aria-hidden="true" />
-        <div className="max-w-3xl text-cream">
-          <p className="eyebrow !text-cream/80">{person.role}</p>
-          <h1 className="mt-6 font-serif text-5xl leading-[1.05] font-medium text-balance sm:text-6xl lg:text-7xl">
+        {/* No overlay: the video is dark enough; a soft shadow keeps the text readable over its bright spots. */}
+        <div className="max-w-3xl text-cream [text-shadow:0_1px_3px_rgb(20_12_30/0.8),0_2px_24px_rgb(20_12_30/0.7)]">
+          <p className="eyebrow !font-bold !text-cream">{person.role}</p>
+          <h1 className="mt-6 font-serif text-5xl leading-[1.05] font-semibold text-balance sm:text-6xl lg:text-7xl">
             {home.heroTitle}
           </h1>
-          <p className="mx-auto mt-7 max-w-xl text-lg leading-relaxed text-cream/85">{home.heroText}</p>
-          <BookingButton locale={locale} className="mt-10 !bg-cream !text-accent hover:!bg-sand" />
+          <p className="mx-auto mt-7 max-w-xl text-lg leading-relaxed font-semibold">{home.heroText}</p>
+          <BookingButton
+            locale={locale}
+            className="mt-10 !bg-cream !text-accent [text-shadow:none] hover:!bg-sand"
+          />
         </div>
       </section>
 

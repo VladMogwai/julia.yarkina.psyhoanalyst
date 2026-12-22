@@ -12,13 +12,14 @@ export const images = {
 } as const;
 
 /**
- * Hero background: kaleidoscope loop by KTkaRAJFreeStock (Pixabay, free for commercial use),
- * https://pixabay.com/videos/kaleidoscope-mandala-pattern-loop-172413/ — slowed to 0.7× with motion-interpolated frames (30 fps), 1280px, no audio.
+ * Hero background: "Colorful shapes moving" by Colin Jones (Pexels, free for commercial use),
+ * https://www.pexels.com/video/colorful-shapes-moving-10861620/ — 30 s cut from 2:00, end cross-faded into the
+ * start for a seamless loop, 1280px, 24 fps, no audio.
  */
 export const heroVideo = {
-  webm: "/videos/hero-kaleidoscope.webm",
-  mp4: "/videos/hero-kaleidoscope.mp4",
-  poster: "/images/hero-kaleidoscope.jpg",
+  webm: "/videos/hero-cosmos.webm",
+  mp4: "/videos/hero-cosmos.mp4",
+  poster: "/images/hero-cosmos.jpg",
 };
 
 const widths = [640, 960, 1280, 1920];

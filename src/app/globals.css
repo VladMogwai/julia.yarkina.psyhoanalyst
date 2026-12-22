@@ -2,13 +2,14 @@
 @plugin "@tailwindcss/typography";
 
 @theme {
-  --color-cream: #f6f1ea;
-  --color-sand: #ece3d7;
-  --color-line: #ddd2c3;
-  --color-ink: #2b2622;
-  --color-muted: #6f655c;
-  --color-accent: #3f5a4a;
-  --color-accent-dark: #2f4538;
+  /* Taken from the hero video: deep violet night, plum, mauve-tinted light. */
+  --color-cream: #f5f1f0;
+  --color-sand: #ebe3e8;
+  --color-line: #dbd0d9;
+  --color-ink: #231a2c;
+  --color-muted: #6a6072;
+  --color-accent: #4b2c5e;
+  --color-accent-dark: #361f45;
   /* The promo page /52 follows Julia's Instagram: black, white and her raspberry accent. */
   --color-promo-ink: #141414;
   --color-promo-accent: #d63a6e;
