@@ -141,7 +141,6 @@ export const ro: Dictionary = {
   selfKnowledge: {
     title: "Cunoaștere de sine",
     buy: "Cumpără",
-    open: "Deschide",
     alreadyBought:
       "Ai cumpărat deja sau ai primit acces? Autentifică-te cu același e-mail și întrebările se vor deschide.",
     signInTitle: "Autentificare",

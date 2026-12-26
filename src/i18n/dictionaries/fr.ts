@@ -141,7 +141,6 @@ export const fr: Dictionary = {
   selfKnowledge: {
     title: "Connaissance de soi",
     buy: "Acheter",
-    open: "Ouvrir",
     alreadyBought:
       "Déjà acheté ou accès offert ? Connectez-vous avec le même e-mail et les questions s’ouvriront.",
     signInTitle: "Connexion",

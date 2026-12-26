@@ -19,7 +19,7 @@ const POLL_LIMIT = 45;
  * After WayForPay: the order is followed until the callback confirms it. The payment page returns
  * the buyer here straight away, while the confirmation may arrive a few seconds later.
  */
-export function ThanksStatus({ locale, texts }: { locale: Locale; texts: Texts }) {
+export function ThanksStatus({ locale, texts, openLabel }: { locale: Locale; texts: Texts; openLabel: string }) {
   const session = useSession();
   const [status, setStatus] = useState<Status>("loading");
   const [product, setProduct] = useState<string | null>(null);
@@ -81,8 +81,8 @@ export function ThanksStatus({ locale, texts }: { locale: Locale; texts: Texts }
         <>
           <p>{texts.thanksApproved}</p>
           {product && productLink(product, locale) && (
-            <a href={productLink(product, locale)!} className="button-primary">
-              {texts.open}
+            <a href={productLink(product, locale)!} className="button-open">
+              {openLabel} <span aria-hidden="true">→</span>
             </a>
           )}
         </>

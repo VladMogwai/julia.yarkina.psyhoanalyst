@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ThanksStatus } from "@/components/self-knowledge/ThanksStatus";
+import { whatYouDontSee } from "@/content/what-you-dont-see";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 
@@ -19,7 +20,7 @@ export default async function ThanksPage({ params }: PageProps<"/[lang]/self-kno
     <section className="container-page pt-14 pb-20 md:pt-20">
       <h1 className="font-serif text-5xl font-medium sm:text-6xl">{texts.thanksTitle}</h1>
       <div className="mt-8 max-w-2xl">
-        <ThanksStatus locale={locale} texts={texts} />
+        <ThanksStatus locale={locale} texts={texts} openLabel={whatYouDontSee[locale].goToQuestions} />
       </div>
     </section>
   );

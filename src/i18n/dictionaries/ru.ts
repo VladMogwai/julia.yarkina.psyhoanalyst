@@ -139,7 +139,6 @@ export const ru = {
   selfKnowledge: {
     title: "Самопознание",
     buy: "Купить",
-    open: "Открыть",
     alreadyBought:
       "Уже покупали или получили доступ? Войдите с тем же email — и вопросы откроются.",
     signInTitle: "Вход",

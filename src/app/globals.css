@@ -44,6 +44,11 @@
   @apply inline-flex items-center justify-center rounded-full whitespace-nowrap bg-accent px-7 py-3.5 text-sm font-semibold tracking-wide text-cream transition-colors hover:bg-accent-dark;
 }
 
+/* The way to bought content: the one thing to press on its page, full width on phones. */
+@utility button-open {
+  @apply inline-flex w-full items-center justify-center gap-3 rounded-full bg-accent px-5 py-5 text-center text-lg font-semibold text-cream transition-colors hover:bg-accent-dark sm:w-auto sm:px-12 sm:py-6 sm:text-xl;
+}
+
 @utility link-underline {
   @apply underline decoration-line decoration-1 underline-offset-4 transition-colors hover:decoration-accent;
 }
@@ -59,6 +64,10 @@
 
   .button-primary {
     @apply promo-button;
+  }
+
+  .button-open {
+    @apply bg-promo-ink text-white hover:bg-promo-accent;
   }
 
   .font-serif {

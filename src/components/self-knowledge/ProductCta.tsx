@@ -97,8 +97,8 @@ export function ProductCta({ product, locale, texts, openLabel, soonLabel, withS
   return (
     <div className="grid justify-items-start gap-4">
       {isOwned ? (
-        <a href={productLink(product, locale) ?? "#"} className="button-primary">
-          {openLabel}
+        <a href={productLink(product, locale) ?? "#"} className="button-open">
+          {openLabel} <span aria-hidden="true">→</span>
         </a>
       ) : price ? (
         <div className="flex flex-wrap items-center gap-5">

@@ -141,7 +141,6 @@ export const uk: Dictionary = {
   selfKnowledge: {
     title: "Самопізнання",
     buy: "Купити",
-    open: "Відкрити",
     alreadyBought:
       "Вже купували або отримали доступ? Увійдіть тим самим email — і запитання відкриються.",
     signInTitle: "Вхід",
